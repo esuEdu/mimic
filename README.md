@@ -1,4 +1,6 @@
-# Go Microservice Payment
+# Mimic
+
+> *Looks like a treasure chest. Only lets the gold out under the right conditions.*
 
 A production-grade payments backend written in Go, built from an empty folder up to a set of microservices running on Kubernetes.
 
@@ -62,6 +64,11 @@ This repository is my code for the course **[Go Microservices Full Course: Build
 ```
 
 This is the target design. It will be refined as the services get built.
+
+## Docs
+
+- [Rules of money](docs/rules.md): how money is stored, moved and kept consistent (integer amounts, double-entry, idempotency, locking, crash safety)
+- [Rules of microservices](docs/microservices.md): independent deploys and scaling, data ownership, failure containment and clear service boundaries
 
 ## Getting started
 
