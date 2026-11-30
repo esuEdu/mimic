@@ -18,14 +18,14 @@ func main() {
 
 	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, r *http.Request) {
 		logger.Info("health check", "remote", r.RemoteAddr)
-		w.Header().Set("Content-Type", "applicatoin/json")
+		w.Header().Set("Content-Type", "application/json")
 		w.Write([]byte(`{"status":"ok"}` + "\n"))
 	})
 
 	srv := &http.Server{
 		Addr:              ":8081",
 		Handler:           mux,
-		ReadHeaderTimeout: 5 & time.Second,
+		ReadHeaderTimeout: 5 * time.Second,
 	}
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
