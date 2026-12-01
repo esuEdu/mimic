@@ -69,6 +69,7 @@ This is the target design. It will be refined as the services get built.
 
 - [Rules of money](docs/rules.md): how money is stored, moved and kept consistent (integer amounts, double-entry, idempotency, locking, crash safety)
 - [Rules of microservices](docs/microservices.md): independent deploys and scaling, data ownership, failure containment and clear service boundaries
+- [Wallet service](docs/wallet_service.md): what the wallet owns, how to run it, and its planned data model, API and events
 
 ## Getting started
 
