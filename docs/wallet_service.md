@@ -59,7 +59,7 @@ Everything lives in [`cmd/wallet/main.go`](../cmd/wallet/main.go).
 
 ## Data model *(planned)*
 
-Wallet owns these tables in its own schema, accessed only through its own Postgres role ([microservices #2](microservices.md#2-each-service-owns-its-data)).
+Wallet owns these tables in its own schema, accessed only through its own Postgres role ([microservices #2](microservices.md#2-each-service-owns-its-data)). The ledger tables (`accounts`, `transactions`, `entries`) are described column by column in [Ledger](ledger.md).
 
 | Table          | Holds                                                                 | Rule |
 |----------------|-----------------------------------------------------------------------|------|
