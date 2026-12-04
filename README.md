@@ -1,6 +1,6 @@
 # Mimic
 
-> *Looks like a treasure chest. Only lets the gold out under the right conditions.*
+> _Looks like a treasure chest. Only lets the gold out under the right conditions._
 
 A production-grade payments backend written in Go, built from an empty folder up to a set of microservices running on Kubernetes.
 
@@ -25,17 +25,17 @@ This repository is my code for the course **[Go Microservices Full Course: Build
 
 ## Tech stack
 
-| Area | Tools |
-| --- | --- |
-| Language | Go |
-| Database | PostgreSQL, [sqlc](https://sqlc.dev/), [pgx](https://github.com/jackc/pgx) |
-| Cache | Redis |
-| Messaging | NATS JetStream |
-| RPC | gRPC (HTTP/JSON at the gateway) |
-| Observability | OpenTelemetry, Prometheus, Grafana |
-| Testing | Go test, testcontainers, the race detector, k6 |
-| Delivery | Multi-stage distroless Docker images, Docker Compose, GitHub Actions |
-| Deployment | Kubernetes, Helm |
+| Area          | Tools                                                                      |
+| ------------- | -------------------------------------------------------------------------- |
+| Language      | Go                                                                         |
+| Database      | PostgreSQL, [sqlc](https://sqlc.dev/), [pgx](https://github.com/jackc/pgx) |
+| Cache         | Redis                                                                      |
+| Messaging     | NATS JetStream                                                             |
+| RPC           | gRPC (HTTP/JSON at the gateway)                                            |
+| Observability | OpenTelemetry, Prometheus, Grafana                                         |
+| Testing       | Go test, testcontainers, the race detector, k6                             |
+| Delivery      | Multi-stage distroless Docker images, Docker Compose, GitHub Actions       |
+| Deployment    | Kubernetes, Helm                                                           |
 
 ## Architecture
 
@@ -86,8 +86,8 @@ Setup and run instructions will be added here as the local infrastructure and se
 
 ## Roadmap
 
-- [ ] 01: Project setup, local infrastructure, graceful shutdown
-- [ ] 02: Designing a double-entry ledger
+- [x] 01: Project setup, local infrastructure, graceful shutdown
+- [x] 02: Designing a double-entry ledger
 - [ ] 03: Type-safe SQL with sqlc + pgx
 - [ ] 04: Config, logging and errors
 - [ ] 05: The wallet API
